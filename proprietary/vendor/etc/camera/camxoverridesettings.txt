@@ -120,7 +120,7 @@ MIVISuperNightSupportMask=0x80
 enableICAInGrid=1
 enableNCSService=1
 #Res1@FPS1|Res2@FPS2 ...,5--720P,6--1080P,8--4K,3001--8K
-vsquality=5@30|6@30|6@60
+vsquality=5@30|6@30|6@60|8@30
 iseispreviewSupported=TRUE
 isNCSFlushFenceJobEnabled=TRUE
 
