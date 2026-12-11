@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/xiaomi/garnet",
         "hardware/qcom-caf/sm8450",
         "hardware/qcom-caf/wlan",
         "hardware/xiaomi",
@@ -35723,6 +35724,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcutils",
+                "libhash_memory_shim",
                 "liblog",
                 "libutils",
                 "libui",
@@ -35795,6 +35797,7 @@ cc_prebuilt_library_shared {
             ],
             shared_libs: [
                 "libcutils",
+                "libhash_memory_shim",
                 "liblog",
                 "libutils",
                 "libtinyxml2",
