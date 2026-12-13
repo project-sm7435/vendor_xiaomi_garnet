@@ -11,8 +11,7 @@ service perf2-hal-1-0 /vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
     class hal
     user root
     group root system readproc oem_2907
-    interface aidl vendor.qti.hardware.perf2
-
+    interface aidl vendor.qti.hardware.perf2.IPerf/default
 
 on property:vendor.change.cgroup=fg && property:vendor.change.cgroup.for.pid=*
     write /dev/cpuset/foreground/tasks ${vendor.change.cgroup.for.pid}
