@@ -2141,6 +2141,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.limits@1.0_system_ext \
     vendor.qti.hardware.limits@1.1_system_ext \
     vendor.qti.qspmhal-V1-ndk_system_ext \
+    vendor.qti.qspmhal@1.0_system_ext \
     vendor.qti.qspmhal@1.0 \
     PowerSaveMode \
     workloadclassifier \
