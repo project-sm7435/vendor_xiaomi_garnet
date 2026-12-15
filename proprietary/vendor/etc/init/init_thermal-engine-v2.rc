@@ -2,7 +2,7 @@
 # All Rights Reserved.
 # Confidential and Proprietary - Qualcomm Technologies, Inc.
 
-service thermal-engine /vendor/bin/thermal-engine-v2
+service thermal-engine /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine.conf
     class main
     user root
     group root
