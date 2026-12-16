@@ -11,5 +11,281 @@ service thermal-engine /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engi
     socket thermal-recv-passive-client stream 0660 system oem_2907
     socket thermal-send-rule stream 0660 system oem_2907
 
+service thermal-engine-performance /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-performance.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-browser /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-browser.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-camera /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-camera.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-dialer /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-dialer.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-gaming /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-gaming.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-navigation /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-navigation.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-streaming /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-streaming.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
+service thermal-engine-video /vendor/bin/thermal-engine-v2 -c /vendor/etc/thermal-engine-video.conf
+    class main
+    user root
+    group root
+    socket thermal-send-client stream 0660 system oem_2907
+    socket thermal-recv-client stream 0660 system oem_2907
+    socket thermal-recv-passive-client stream 0660 system oem_2907
+    socket thermal-send-rule stream 0660 system oem_2907
+    disabled
+
 on property:sys.boot_completed=1
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
     restart thermal-engine
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=1
+    stop thermal-engine
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-performance
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=2
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-browser
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=3
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-camera
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=4
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-dialer
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=5
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-gaming
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=6
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-navigation
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=7
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-video
+    start thermal-engine-streaming
+
+on property:sys.boot_completed=1 && property:sys.thermal.gaming=8
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    start thermal-engine-video
+
+on property:sys.thermal.gaming=0
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine
+
+on property:sys.thermal.gaming=1
+    stop thermal-engine
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-performance
+
+on property:sys.thermal.gaming=2
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-browser
+
+on property:sys.thermal.gaming=3
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-camera
+
+on property:sys.thermal.gaming=4
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-dialer
+
+on property:sys.thermal.gaming=5
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-gaming
+
+on property:sys.thermal.gaming=6
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-streaming
+    stop thermal-engine-video
+    start thermal-engine-navigation
+
+on property:sys.thermal.gaming=7
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-video
+    start thermal-engine-streaming
+
+on property:sys.thermal.gaming=8
+    stop thermal-engine
+    stop thermal-engine-performance
+    stop thermal-engine-browser
+    stop thermal-engine-camera
+    stop thermal-engine-dialer
+    stop thermal-engine-gaming
+    stop thermal-engine-navigation
+    stop thermal-engine-streaming
+    start thermal-engine-video
+
