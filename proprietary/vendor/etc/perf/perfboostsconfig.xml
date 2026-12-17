@@ -409,7 +409,7 @@
             Id="0x00001080" Type="4" Enable="true" Timeout="115" Fps="120" Target="parrot"
             Resources="0x40800000, 1900, 0x40800100, 1497,
                        0x40C00000, 2, 0x40C74000, 0xF0, 0x40408000, 0x27, 0x41000000, 3,
-                       0x40C78000, 0, 0x40C7C000, 0, 0x42C20000, 1" />
+                       0x40C78000, 0, 0x40C7C000, 0, 0x42C20000, 1, 0x42804000, 2" />
 
         <!-- GPU_MIN_POWER_LEVEL resource opcode,value-->
         <Config
