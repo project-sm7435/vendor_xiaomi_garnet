@@ -1211,6 +1211,7 @@ PRODUCT_PACKAGES += \
     libTrustedUIVM \
     libXMFaceFocus \
     lib_misound_asc \
+    misound_asc_model.tflite \
     libadm \
     libadsp_default_listener \
     libadsprpc \

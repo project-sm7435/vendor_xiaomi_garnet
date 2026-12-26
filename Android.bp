@@ -11945,6 +11945,14 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
+prebuilt_etc {
+    name: "misound_asc_model.tflite",
+    owner: "xiaomi",
+    src: "proprietary/vendor/etc/misound_asc_model.tflite",
+    filename_from_src: true,
+    soc_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libadm",
     owner: "xiaomi",
