@@ -216,8 +216,8 @@
         <!-- CPUBOOST_MIN_FREQ LITTLE Core resource opcode,value -->
         <!-- GPU_MIN_POWER_LEVELresource opcode,value -->
         <Config
-                Id="0x000010A5" Enable="false" Timeout="5000" Fps="60"
-                Resources="0x40800100, 0xFFF, 0x42804000, 0" />
+                Id="0x000010A5" Enable="true" Timeout="5000"
+                Resources="0x40800100, 0xFFF, 0x42804000, 2" />
 
     <!--Vertical Scroll boost-->
         <!-- CPUBOOST_MIN_FREQ BIG CORE resource opcode, value -->
