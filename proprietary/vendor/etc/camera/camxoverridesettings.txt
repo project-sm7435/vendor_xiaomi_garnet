@@ -118,11 +118,11 @@ MIVISuperNightSupportMask=0x80
 
 # Video EIS
 enableICAInGrid=1
-enableNCSService=1
+enableNCSService=0
 #Res1@FPS1|Res2@FPS2 ...,5--720P,6--1080P,8--4K,3001--8K
 vsquality=5@30|6@30|6@60|8@30
 iseispreviewSupported=TRUE
-isNCSFlushFenceJobEnabled=TRUE
+isNCSFlushFenceJobEnabled=FALSE
 
 # Video skinbeautifie/Filter/Mimovie
 isVideoBeautifierSupported=TRUE
@@ -190,10 +190,10 @@ enableOISOptimization=TRUE
 #cam sync
 multiCameraSWFrameSyncInterval=5
 multiCameraHWSyncMask=0
-multiCameraFPSMatchMask=0x1
-multiCameraFrameSyncMask=0x1
-multiCameraExposureTimeMatch=TRUE
-enableExposureTimeMatch=TRUE
+multiCameraFPSMatchMask=0
+multiCameraFrameSyncMask=0
+multiCameraExposureTimeMatch=FALSE
+enableExposureTimeMatch=FALSE
 #multiCameraDetectFrameSync=TRUE
 multiCameraSWFrameSyncType=SOFSync
 
