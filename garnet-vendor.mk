@@ -450,6 +450,12 @@ PRODUCT_COPY_FILES += \
     vendor/xiaomi/garnet/proprietary/vendor/etc/camera/28.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/28.png \
     vendor/xiaomi/garnet/proprietary/vendor/etc/camera/72.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/72.png \
     vendor/xiaomi/garnet/proprietary/vendor/etc/camera/73.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/73.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/169.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/169.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/170.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/170.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/171.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/171.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/172.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/172.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/173.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/173.png \
+    vendor/xiaomi/garnet/proprietary/vendor/etc/camera/174.png:$(TARGET_COPY_OUT_VENDOR)/etc/camera/174.png \
     vendor/xiaomi/garnet/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
     vendor/xiaomi/garnet/proprietary/vendor/etc/cne/profileMwqem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/profileMwqem.xml \
     vendor/xiaomi/garnet/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile1.xml \

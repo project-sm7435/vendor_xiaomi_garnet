@@ -50,3 +50,33 @@ on post-fs-data
     chmod 0644 /data/vendor/camera/73.png
     chown root root /data/vendor/camera/73.png
     restorecon /data/vendor/camera/73.png
+
+    copy /vendor/etc/camera/169.png /data/vendor/camera/169.png
+    chmod 0644 /data/vendor/camera/169.png
+    chown root root /data/vendor/camera/169.png
+    restorecon /data/vendor/camera/169.png
+
+    copy /vendor/etc/camera/170.png /data/vendor/camera/170.png
+    chmod 0644 /data/vendor/camera/170.png
+    chown root root /data/vendor/camera/170.png
+    restorecon /data/vendor/camera/170.png
+
+    copy /vendor/etc/camera/171.png /data/vendor/camera/171.png
+    chmod 0644 /data/vendor/camera/171.png
+    chown root root /data/vendor/camera/171.png
+    restorecon /data/vendor/camera/171.png
+
+    copy /vendor/etc/camera/172.png /data/vendor/camera/172.png
+    chmod 0644 /data/vendor/camera/172.png
+    chown root root /data/vendor/camera/172.png
+    restorecon /data/vendor/camera/172.png
+
+    copy /vendor/etc/camera/173.png /data/vendor/camera/173.png
+    chmod 0644 /data/vendor/camera/173.png
+    chown root root /data/vendor/camera/173.png
+    restorecon /data/vendor/camera/173.png
+
+    copy /vendor/etc/camera/174.png /data/vendor/camera/174.png
+    chmod 0644 /data/vendor/camera/174.png
+    chown root root /data/vendor/camera/174.png
+    restorecon /data/vendor/camera/174.png
