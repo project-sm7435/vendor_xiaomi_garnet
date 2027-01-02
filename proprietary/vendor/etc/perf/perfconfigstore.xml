@@ -110,6 +110,7 @@ ________________________________________________________________________________
 
                 <Prop Name="ro.vendor.iocgrp.config"                 Value="1"      />
                 <Prop Name="vendor.perf.horizontalflingboost.enable" Value="true" />
+                <Prop Name="vendor.perf.expensive_rendering"         Value="1"      />
                 <Prop Name="ro.vendor.qti.sys.fw.bservice_enable"    Value="true"   />
                 <Prop Name="ro.vendor.qti.sys.fw.bservice_age"       Value="300000" />
                 <Prop Name="ro.vendor.qti.sys.fw.bservice_age"       Value="5000"   Ram="3" />
