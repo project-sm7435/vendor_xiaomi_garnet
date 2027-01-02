@@ -4,6 +4,7 @@
 
 soong_namespace {
     imports: [
+        "device/xiaomi/garnet",
         "hardware/qcom-caf/sm8450",
         "hardware/qcom-caf/wlan",
         "hardware/xiaomi",
@@ -34842,6 +34843,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libqti-perfd-client.so",
             ],
             shared_libs: [
+                "libqti_perfd_client_shim",
                 "libcutils",
                 "libutils",
                 "liblog",
